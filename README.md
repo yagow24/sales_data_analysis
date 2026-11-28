@@ -43,9 +43,9 @@ An end-to-end exploratory data analysis (EDA) project analyzing 12 months of rea
 3. **Top Revenue City:** **San Francisco (CA)** recorded the highest city-level revenue at **$8,254,743.55**.
 
 ## Visualizations
-![Monthly Sales](monthly_sales.png)
-![Top 10 Products](top_products.png)
-![Sales by City](city_sales.png)
+![Monthly Sales](Monthly Sales.png)
+![Top 10 Products](Top 10 best product.png)
+![Sales by City](City Sales Chart.png)
 
 ## Business Recommendations
 - **Plan Ahead for Q4 Demand:** Increase inventory and launch targeted promotions ahead of December to capture peak holiday sales without stockouts.
@@ -101,9 +101,9 @@ An end-to-end exploratory data analysis (EDA) project analyzing 12 months of rea
 3. **Top Revenue City:** **San Francisco (CA)** recorded the highest city-level revenue at **$8,254,743.55**.
 
 ## Visualizations
-![Monthly Sales](monthly_sales.png)
-![Top 10 Products](top_products.png)
-![Sales by City](city_sales.png)
+![Monthly Sales](Monthly Sales.png)
+![Top 10 Products](Top 10 best product.png)
+![Sales by City](City Sales Chart.png)
 
 ## Business Recommendations
 - **Plan Ahead for Q4 Demand:** Increase inventory and launch targeted promotions ahead of December to capture peak holiday sales without stockouts.
@@ -157,9 +157,9 @@ An end-to-end exploratory data analysis (EDA) project analyzing 12 months of rea
 3. **Top Revenue City:** **San Francisco (CA)** recorded the highest city-level revenue at **$8,254,743.55**.
 
 ## Visualizations
-![Monthly Sales](monthly_sales.png)
-![Top 10 Products](top_products.png)
-![Sales by City](city_sales.png)
+![Monthly Sales](Monthly Sales.png)
+![Top 10 Products](Top 10 best product.png)
+![Sales by City](City Sales Chart.png)
 
 ## Business Recommendations
 - **Plan Ahead for Q4 Demand:** Increase inventory and launch targeted promotions ahead of December to capture peak holiday sales without stockouts.
