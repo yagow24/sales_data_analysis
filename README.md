@@ -115,5 +115,5 @@ An end-to-end exploratory data analysis (EDA) project analyzing 12 months of rea
 ---
 
 ## How to Run
-1. Open `Sales_Data_Analysis.ipynb` in **Google Colab**.
+1. Open `sales_data_analysis.ipynb` in **Google Colab**.
 2. Click **Runtime → Run all** (the notebook automatically fetches the 12 CSV files, cleans the data, and generates all charts).
